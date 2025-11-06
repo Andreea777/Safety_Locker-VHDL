@@ -1,0 +1,636 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<project source="3.8.0" version="1.0">
+  This file is intended to be loaded by Logisim-evolution v3.8.0(https://github.com/logisim-evolution/).
+
+  <lib desc="#Wiring" name="0">
+    <tool name="Pin">
+      <a name="appearance" val="classic"/>
+    </tool>
+  </lib>
+  <lib desc="#Gates" name="1"/>
+  <lib desc="#Plexers" name="2"/>
+  <lib desc="#Arithmetic" name="3"/>
+  <lib desc="#Memory" name="4"/>
+  <lib desc="#I/O" name="5"/>
+  <lib desc="#TTL" name="6"/>
+  <lib desc="#TCL" name="7"/>
+  <lib desc="#Base" name="8"/>
+  <lib desc="#BFH-Praktika" name="9"/>
+  <lib desc="#Input/Output-Extra" name="10"/>
+  <lib desc="#Soc" name="11"/>
+  <main name="main"/>
+  <options>
+    <a name="gateUndefined" val="ignore"/>
+    <a name="simlimit" val="1000"/>
+    <a name="simrand" val="0"/>
+  </options>
+  <mappings>
+    <tool lib="8" map="Button2" name="Poke Tool"/>
+    <tool lib="8" map="Button3" name="Menu Tool"/>
+    <tool lib="8" map="Ctrl Button1" name="Menu Tool"/>
+  </mappings>
+  <toolbar>
+    <tool lib="8" name="Poke Tool"/>
+    <tool lib="8" name="Edit Tool"/>
+    <tool lib="8" name="Wiring Tool"/>
+    <tool lib="8" name="Text Tool"/>
+    <sep/>
+    <tool lib="0" name="Pin"/>
+    <tool lib="0" name="Pin">
+      <a name="facing" val="west"/>
+      <a name="output" val="true"/>
+    </tool>
+    <sep/>
+    <tool lib="1" name="NOT Gate"/>
+    <tool lib="1" name="AND Gate"/>
+    <tool lib="1" name="OR Gate"/>
+    <tool lib="1" name="XOR Gate"/>
+    <tool lib="1" name="NAND Gate"/>
+    <tool lib="1" name="NOR Gate"/>
+    <sep/>
+    <tool lib="4" name="D Flip-Flop"/>
+    <tool lib="4" name="Register"/>
+  </toolbar>
+  <circuit name="main">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="main"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="2.0"/>
+  </circuit>
+  <circuit name="compare2NrsFromRegisters">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="compare2NrsFromRegisters"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="2.0"/>
+    <comp lib="0" loc="(120,140)" name="Power"/>
+    <comp lib="0" loc="(140,160)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="A"/>
+      <a name="width" val="4"/>
+    </comp>
+    <comp lib="0" loc="(140,320)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="B"/>
+      <a name="width" val="4"/>
+    </comp>
+    <comp lib="0" loc="(140,360)" name="Ground"/>
+    <comp lib="0" loc="(150,190)" name="Ground"/>
+    <comp lib="0" loc="(50,80)" name="Clock">
+      <a name="facing" val="south"/>
+    </comp>
+    <comp lib="0" loc="(680,220)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="EQUAL"/>
+      <a name="output" val="true"/>
+    </comp>
+    <comp loc="(370,120)" name="holdandload">
+      <a name="appearance" val="logisim_evolution"/>
+    </comp>
+    <comp loc="(370,280)" name="holdandload">
+      <a name="appearance" val="logisim_evolution"/>
+    </comp>
+    <comp loc="(660,220)" name="comp4bits">
+      <a name="appearance" val="logisim_evolution"/>
+    </comp>
+    <wire from="(120,140)" to="(120,300)"/>
+    <wire from="(120,140)" to="(150,140)"/>
+    <wire from="(120,300)" to="(150,300)"/>
+    <wire from="(140,160)" to="(150,160)"/>
+    <wire from="(140,320)" to="(150,320)"/>
+    <wire from="(140,340)" to="(140,360)"/>
+    <wire from="(140,340)" to="(150,340)"/>
+    <wire from="(150,180)" to="(150,190)"/>
+    <wire from="(370,120)" to="(400,120)"/>
+    <wire from="(370,280)" to="(400,280)"/>
+    <wire from="(400,120)" to="(400,220)"/>
+    <wire from="(400,220)" to="(440,220)"/>
+    <wire from="(400,240)" to="(400,280)"/>
+    <wire from="(400,240)" to="(440,240)"/>
+    <wire from="(50,120)" to="(150,120)"/>
+    <wire from="(50,120)" to="(50,280)"/>
+    <wire from="(50,280)" to="(150,280)"/>
+    <wire from="(50,80)" to="(50,120)"/>
+    <wire from="(660,220)" to="(680,220)"/>
+  </circuit>
+  <circuit name="LogicDiagram">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="LogicDiagram"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="2.0"/>
+    <comp lib="0" loc="(100,260)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="UP"/>
+    </comp>
+    <comp lib="0" loc="(100,280)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="DOWN"/>
+    </comp>
+    <comp lib="0" loc="(50,130)" name="Clock"/>
+    <comp lib="0" loc="(910,810)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="west"/>
+      <a name="label" val="EqualPins"/>
+      <a name="output" val="true"/>
+    </comp>
+    <comp lib="1" loc="(880,740)" name="AND Gate">
+      <a name="inputs" val="3"/>
+      <a name="size" val="70"/>
+    </comp>
+    <comp lib="2" loc="(70,420)" name="Demultiplexer">
+      <a name="facing" val="south"/>
+      <a name="select" val="3"/>
+      <a name="width" val="4"/>
+    </comp>
+    <comp loc="(300,130)" name="freqDivider">
+      <a name="appearance" val="logisim_evolution"/>
+    </comp>
+    <comp loc="(370,240)" name="UpDownCounter">
+      <a name="appearance" val="logisim_evolution"/>
+    </comp>
+    <comp loc="(390,680)" name="holdandload">
+      <a name="appearance" val="logisim_evolution"/>
+    </comp>
+    <comp loc="(390,810)" name="holdandload">
+      <a name="appearance" val="logisim_evolution"/>
+    </comp>
+    <comp loc="(400,1050)" name="holdandload">
+      <a name="appearance" val="logisim_evolution"/>
+    </comp>
+    <comp loc="(400,440)" name="holdandload">
+      <a name="appearance" val="logisim_evolution"/>
+      <a name="label" val="Reg_Digit1"/>
+    </comp>
+    <comp loc="(400,560)" name="holdandload">
+      <a name="appearance" val="logisim_evolution"/>
+    </comp>
+    <comp loc="(400,930)" name="holdandload">
+      <a name="appearance" val="logisim_evolution"/>
+    </comp>
+    <comp loc="(760,660)" name="comp4bits">
+      <a name="appearance" val="logisim_evolution"/>
+    </comp>
+    <comp loc="(760,740)" name="comp4bits">
+      <a name="appearance" val="logisim_evolution"/>
+    </comp>
+    <comp loc="(760,820)" name="comp4bits">
+      <a name="appearance" val="logisim_evolution"/>
+    </comp>
+    <wire from="(100,260)" to="(150,260)"/>
+    <wire from="(100,280)" to="(150,280)"/>
+    <wire from="(130,1050)" to="(180,1050)"/>
+    <wire from="(130,200)" to="(130,240)"/>
+    <wire from="(130,200)" to="(300,200)"/>
+    <wire from="(130,240)" to="(130,440)"/>
+    <wire from="(130,240)" to="(150,240)"/>
+    <wire from="(130,440)" to="(130,560)"/>
+    <wire from="(130,440)" to="(180,440)"/>
+    <wire from="(130,560)" to="(130,680)"/>
+    <wire from="(130,560)" to="(180,560)"/>
+    <wire from="(130,680)" to="(130,810)"/>
+    <wire from="(130,680)" to="(170,680)"/>
+    <wire from="(130,810)" to="(130,930)"/>
+    <wire from="(130,810)" to="(170,810)"/>
+    <wire from="(130,930)" to="(130,1050)"/>
+    <wire from="(130,930)" to="(180,930)"/>
+    <wire from="(300,130)" to="(300,200)"/>
+    <wire from="(370,240)" to="(380,240)"/>
+    <wire from="(380,240)" to="(380,320)"/>
+    <wire from="(390,680)" to="(400,680)"/>
+    <wire from="(390,810)" to="(420,810)"/>
+    <wire from="(400,1050)" to="(490,1050)"/>
+    <wire from="(400,440)" to="(540,440)"/>
+    <wire from="(400,560)" to="(520,560)"/>
+    <wire from="(400,670)" to="(400,680)"/>
+    <wire from="(400,670)" to="(510,670)"/>
+    <wire from="(400,930)" to="(480,930)"/>
+    <wire from="(420,680)" to="(420,810)"/>
+    <wire from="(420,680)" to="(540,680)"/>
+    <wire from="(480,760)" to="(480,930)"/>
+    <wire from="(480,760)" to="(540,760)"/>
+    <wire from="(490,840)" to="(490,1050)"/>
+    <wire from="(490,840)" to="(540,840)"/>
+    <wire from="(50,130)" to="(80,130)"/>
+    <wire from="(510,670)" to="(510,820)"/>
+    <wire from="(510,820)" to="(540,820)"/>
+    <wire from="(520,560)" to="(520,740)"/>
+    <wire from="(520,740)" to="(540,740)"/>
+    <wire from="(540,440)" to="(540,660)"/>
+    <wire from="(70,320)" to="(380,320)"/>
+    <wire from="(70,320)" to="(70,420)"/>
+    <wire from="(760,660)" to="(810,660)"/>
+    <wire from="(760,740)" to="(810,740)"/>
+    <wire from="(760,820)" to="(810,820)"/>
+    <wire from="(810,660)" to="(810,710)"/>
+    <wire from="(810,770)" to="(810,820)"/>
+    <wire from="(880,740)" to="(900,740)"/>
+    <wire from="(900,740)" to="(900,810)"/>
+    <wire from="(900,810)" to="(910,810)"/>
+  </circuit>
+  <vhdl name="comp4bits">library IEEE;
+use ieee.std_logic_1164.all;
+use ieee.std_logic_arith.all;
+use ieee.std_logic_unsigned.all;
+
+entity comp4bits is
+    Port ( a, b: in STD_LOGIC_VECTOR (3 downto 0);
+           f_eq : out STD_LOGIC);
+end comp4bits;
+
+architecture comparator of comp4bits is
+
+begin
+f_eq &lt;= '1' when (a = b)
+else '0';
+
+end comparator;</vhdl>
+  <vhdl name="decoder">library IEEE;
+use IEEE.STD_LOGIC_1164.ALL;
+use IEEE.STD_LOGIC_ARITH.ALL;
+use IEEE.STD_LOGIC_UNSIGNED.ALL;
+
+-- 3 to 8  binary DECODER
+entity decoder is
+Port ( sel : in STD_LOGIC_VECTOR (2 downto 0);
+       output : out STD_LOGIC_VECTOR (7 downto 0));
+end decoder;
+
+architecture Behavioral of decoder is
+begin
+
+output (7 downto 0) &lt;= 
+    "00000001" when sel = "000" else 
+    "00000010" when sel = "001" else 
+    "00000100" when sel = "010" else
+    "00001000" when sel =  "011" else
+    "00010000" when sel = "100" else
+    "00100000" when sel = "101" else
+    "01000000" when sel = "110" else
+    "10000000" when sel = "111" else
+    "00000000";
+
+end Behavioral;
+
+</vhdl>
+  <vhdl name="HEX2Seg">library IEEE;
+use IEEE.STD_LOGIC_1164.ALL;
+
+entity HEX2Seg is
+    Port ( hex : in STD_LOGIC_VECTOR (3 downto 0);
+           seg : out STD_LOGIC_VECTOR (6 downto 0);
+           dp  : out STD_LOGIC);
+end HEX2Seg;
+
+architecture Behavioral of HEX2Seg is
+
+begin
+seg(6 downto 0) &lt;=
+        --  gfedcba 
+           "1000000" when HEX="0000" else --0
+           "1001111" when HEX="0001" else --1
+           "0100100" when HEX="0010" else --2
+           "0110000" when HEX="0011" else --3
+           "0011001" when HEX="0100" else --4
+           "0010010" when HEX="0101" else --5
+           "0000010" when HEX="0110" else --6
+           "1111000" when HEX="0111" else --7
+           "0000000" when HEX="1000" else --8
+           "0010000" when HEX="1001" else --9
+           "0001000" when HEX="1010" else --A
+           "0000011" when HEX="1011" else --b
+           "1000110" when HEX="1100" else --C
+           "0100001" when HEX="1101" else --d
+           "0000110" when HEX="1110" else --E
+           "0001110" when HEX="1111" else --F
+           "0000000";       
+dp &lt;= '1';
+end Behavioral;
+</vhdl>
+  <vhdl name="MUX_16X1">library IEEE;
+use IEEE.STD_LOGIC_1164.ALL;
+
+entity MUX_16X1 is
+    Port ( data_in : in STD_LOGIC_VECTOR (15 downto 0);
+           sel : in STD_LOGIC_VECTOR (3 downto 0);
+           data_out : out STD_LOGIC);
+end MUX_16X1;
+
+architecture Behavioral of MUX_16X1 is
+
+begin
+
+process (sel, data_in)
+begin
+case sel is 
+    when "0000" =&gt;
+        data_out &lt;= data_in(0);
+    when "0001" =&gt;
+        data_out &lt;= data_in(1);
+    when "0010" =&gt;
+        data_out &lt;= data_in(2);
+    when "0011" =&gt;
+        data_out &lt;= data_in(3);
+    when "0100" =&gt;
+        data_out &lt;= data_in(4);    
+    when "0101" =&gt;
+        data_out &lt;= data_in(5);
+    when "0110" =&gt;
+        data_out &lt;= data_in(6);
+    when "0111" =&gt;
+        data_out &lt;= data_in(7);
+    when "1000" =&gt;
+        data_out &lt;= data_in(8); 
+    when "1001" =&gt;
+        data_out &lt;= data_in(9);   
+    when "1010" =&gt;
+        data_out &lt;= data_in(10);
+    when "1011" =&gt;
+        data_out &lt;= data_in(11);
+    when "1100" =&gt;
+        data_out &lt;= data_in(12);
+    when "1101" =&gt;
+         data_out &lt;= data_in(13);
+    when "1110" =&gt;
+         data_out &lt;= data_in(14);
+    when "1111" =&gt;
+         data_out &lt;= data_in(15);
+    when others =&gt;
+        data_out &lt;= '0';
+    
+end case;
+end process;
+
+end Behavioral;
+
+</vhdl>
+  <vhdl name="holdandload">library IEEE;
+use IEEE.STD_LOGIC_1164.ALL;
+
+entity holdandload is
+    Port (
+        clk : in std_logic;
+        load : in std_logic;
+        data_in : in std_logic_vector(3 downto 0);
+        hold : in std_logic;
+        data_out : out std_logic_vector(3 downto 0)
+    );
+end holdandload;
+
+architecture Behavioral of holdandload is
+    signal register_data : std_logic_vector(3 downto 0);
+begin
+    process(clk)
+    begin
+        if rising_edge(clk) then
+            if hold = '1' then
+                data_out &lt;= register_data; -- keep current value
+            elsif load = '1' then
+                register_data &lt;= data_in; -- load new data
+                data_out &lt;= data_in;      -- output loaded data
+            end if;
+        end if;
+    end process;
+end Behavioral;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</vhdl>
+  <vhdl name="freqDivider">
+library IEEE;
+use IEEE.STD_LOGIC_1164.ALL;
+use IEEE.std_logic_unsigned.all;
+
+entity freqDivider is
+    Port ( clk100 : in STD_LOGIC;
+            clk1: out STD_LOGIC);
+end freqDivider;
+
+architecture Division of freqDivider is
+begin
+process (clk100)
+variable count: std_logic_vector (15 downto 0) := (others =&gt; '0');
+
+begin
+if clk100'event and clk100 = '1' then
+    count := count+1;
+end if;
+clk1 &lt;= count(15);
+end process;
+end Division;
+
+</vhdl>
+  <vhdl name="D_FF">library IEEE;
+use IEEE.STD_LOGIC_1164.ALL;
+
+entity D_FF is
+    Port ( D : in STD_LOGIC;
+           EN : in STD_LOGIC;
+           CLK : in STD_LOGIC;
+           Q : out STD_LOGIC);
+end D_FF;
+
+architecture Behavioral of D_FF is
+begin
+    process (CLK)
+    begin
+       if (rising_edge(CLK)) then
+           if EN = '1' then
+                Q &lt;= D;
+            else Q &lt;= 'Z';
+           end if;
+       end if;
+    end process;
+end Behavioral;
+
+
+
+
+
+
+
+</vhdl>
+  <vhdl name="andGate3Inp">library IEEE;
+use IEEE.STD_LOGIC_1164.ALL;
+
+entity andGate3Inp is
+    Port ( a : in STD_LOGIC;
+           b : in STD_LOGIC;
+           c : in STD_LOGIC;
+           y : out STD_LOGIC);
+end andGate3Inp;
+
+architecture Behavioral of andGate3Inp is
+
+begin
+y &lt;= a and b and c;
+
+end Behavioral;</vhdl>
+  <vhdl name="debouncerTry1">
+library IEEE;
+use IEEE.STD_LOGIC_1164.ALL;
+
+entity debouncerTry1 is
+  Port (BTN : in STD_LOGIC;
+        CLK_DB : in STD_LOGIC; -- (CLK100)
+        BTN_DB : out STD_LOGIC
+   );
+end debouncerTry1;
+
+architecture Behavioral of debouncerTry1 is
+
+component freqDivider is
+    Port ( clk100 : in STD_LOGIC;
+            clk1: out STD_LOGIC);
+end component;
+
+component D_FF is
+    Port ( D : in STD_LOGIC;
+           EN : in STD_LOGIC;
+           CLK : in STD_LOGIC;
+           Q : out STD_LOGIC);
+end component;
+
+component andGate3Inp is
+    Port ( a : in STD_LOGIC;
+           b : in STD_LOGIC;
+           c : in STD_LOGIC;
+           y : out STD_LOGIC);
+end component;
+
+-- Intermediate signals
+signal int_clk : STD_LOGIC;
+signal int1 : STD_LOGIC;
+signal int2 : STD_LOGIC;
+signal int3 : STD_LOGIC;
+
+begin
+
+-- Components
+freq1: freqDivider port map (clk100 =&gt; CLK_DB, clk1 =&gt; int_clk);
+dff1: D_FF port map (D =&gt; BTN, EN =&gt; int_clk, CLK =&gt; CLK_DB, Q =&gt; int1);
+dff2: D_FF port map (D =&gt; int1, EN =&gt; '1', CLK =&gt; CLK_DB, Q =&gt; int2);
+dff3: D_FF port map (D =&gt; int2, EN =&gt; '1', CLK =&gt; CLK_DB, Q =&gt; int3);
+andgate1: andGate3Inp port map (a =&gt; int1, b =&gt; int2, c =&gt; int3, y =&gt; BTN_DB);
+
+end Behavioral;
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</vhdl>
+  <vhdl name="UpDownCounter">library IEEE;
+use IEEE.STD_LOGIC_1164.ALL;
+use IEEE.numeric_std.ALL;
+
+entity UpDownCounter is
+    Port ( 
+        clock : in STD_LOGIC;
+        UP : in STD_LOGIC;
+        DOWN : in STD_LOGIC;
+        SEG : out STD_LOGIC_VECTOR(3 downto 0)
+    );
+end UpDownCounter;
+
+architecture Behavioral of UpDownCounter is
+    component debouncer is
+        Port (
+            BTN : in STD_LOGIC;
+            CLK_DB : in STD_LOGIC;
+            BTN_DB : out STD_LOGIC
+        );
+    end component;
+    
+    component freqDivider_Counter is
+        Port (
+            clk100 : in STD_LOGIC;
+            clk_Counter : out STD_LOGIC
+        );
+    end component;
+
+    signal btn_up_db : STD_LOGIC;
+    signal btn_down_db : STD_LOGIC;
+    signal counter : unsigned(3 downto 0) := (others =&gt; '0');
+    signal clk_div : STD_LOGIC;
+    signal btn_up_edge : STD_LOGIC := '0';
+    signal btn_down_edge : STD_LOGIC := '0';
+    signal btn_up_prev : STD_LOGIC := '0';
+    signal btn_down_prev : STD_LOGIC := '0';
+
+begin
+    freq1: freqDivider_Counter port map (clk100 =&gt; clock, clk_Counter =&gt; clk_div);
+
+    debouncer_up: debouncer port map (BTN =&gt; UP, CLK_DB =&gt; clk_div, BTN_DB =&gt; btn_up_db);
+    debouncer_down: debouncer port map (BTN =&gt; DOWN, CLK_DB =&gt; clk_div, BTN_DB =&gt; btn_down_db);
+
+    process(clk_div)
+    begin
+        if rising_edge(clk_div) then
+            btn_up_prev &lt;= btn_up_db;
+            btn_down_prev &lt;= btn_down_db;
+
+            -- Detect rising edge of the debounced UP button
+            if btn_up_db = '1' and btn_up_prev = '0' then
+                counter &lt;= counter + 1;
+            end if;
+
+            -- Detect rising edge of the debounced DOWN button
+            if btn_down_db = '1' and btn_down_prev = '0' then
+                counter &lt;= counter - 1;
+            end if;
+        end if;
+    end process;
+
+    SEG &lt;= STD_LOGIC_VECTOR(counter);
+
+end Behavioral;
+</vhdl>
+  <vhdl name="binary_up_counter">library IEEE;
+use IEEE.STD_LOGIC_1164.ALL;
+use IEEE.STD_LOGIC_ARITH.ALL;
+use IEEE.STD_LOGIC_UNSIGNED.ALL;
+
+entity binary_up_counter is
+    Port (
+        clk : in std_logic;  -- Clock signal
+        reset : in std_logic;  -- Asynchronous reset signal
+        count : out std_logic_vector(3 downto 0)  -- 4-bit counter output
+    );
+end binary_up_counter;
+
+architecture Behavioral of binary_up_counter is
+    signal counter : std_logic_vector(3 downto 0);  -- Internal counter signal
+begin
+    process(clk, reset)  -- Sensitivity to clock and reset
+    begin
+        if reset = '1' then  -- Asynchronous reset
+            counter &lt;= "0000";  -- Reset counter to zero
+        elsif rising_edge(clk) then
+            counter &lt;= counter + 1;  -- Increment counter by 1 on clock rising edge
+        end if;
+    end process;
+
+    count &lt;= counter;  -- Output the current count value
+end Behavioral;
+</vhdl>
+</project>

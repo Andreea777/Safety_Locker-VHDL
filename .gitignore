@@ -1,0 +1,41 @@
+# VHDL and simulation junk files
+*.vcd
+*.wlf
+*.asdb
+*.log
+*.jou
+*.wcfg
+*.xrf
+*.xml
+*.bak
+
+# Vivado / ModelSim / Quartus auto-generated build folders
+.sim/
+.runs/
+.cache/
+.hw/
+.ip_user_files/
+.webtalk/
+.vivado/
+.tmp/
+work/
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# Logisim backup files
+*.bak
+*.bkp
+
+# Temporary / compiled files
+*.o
+*.obj
+*.exe
+*.dll
+*.wav
+*.zip
+
+# VSCode, JetBrains, etc. IDE configs
+.vscode/
+.idea/
